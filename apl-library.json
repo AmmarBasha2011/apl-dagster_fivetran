@@ -1,0 +1,20 @@
+{
+  "name": "dagster_fivetran",
+  "package": "dagster-fivetran",
+  "version": "1.0.0",
+  "title": "مكتبة dagster_fivetran — مكتبة dagster_fivetran للغة APL للغة APL",
+  "description": "مكتبة dagster_fivetran للغة APL. كلمات عربية للغة APL تلف حزمة dagster_fivetran.",
+  "entry": "dagster_fivetran_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dagster-fivetran"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dagster_fivetran"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dagster_fivetran"
+}
